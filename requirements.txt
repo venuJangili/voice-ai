@@ -1,0 +1,6 @@
+streamlit
+openai-whisper
+sounddevice
+scipy
+requests
+python-dotenv
